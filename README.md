@@ -282,14 +282,6 @@ mobile/build/app/outputs/flutter-apk/app-release.apk
 
 Build artifacts are intentionally ignored by git. Rebuild the APK from source whenever you need a fresh distributable.
 
-## 11. Live Demo
-
-Web: [https://weathergpt-coral-psi.vercel.app/](https://weathergpt-coral-psi.vercel.app/)
-
-## 12. Video
-
-Demo Video: [https://youtu.be/XvyzF2WNxIU]
-
 ## 13. Devloper
 
 * **Jahid Khan**
