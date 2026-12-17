@@ -290,13 +290,8 @@ Web: [https://weathergpt-coral-psi.vercel.app/](https://weathergpt-coral-psi.ver
 
 Demo Video: [https://youtu.be/XvyzF2WNxIU]
 
-## 13. Team
+## 13. Devloper
 
-* **Soumen Mishra** ([Soumen044](https://github.com/Soumen044))(soumenmishra187@gmail.com)
-* **Dwaipayan Ch. Adhikary** ([dwaipayanchaadhikaryy@gmail.com](mailto:dwaipayanchaadhikaryy@gmail.com))
-* **Ashok Kumar Mahata** ([ashokmahata52@gmail.com](mailto:ashokmahata52@gmail.com))
-* **Subham Patra** ([subhampatr2006@gmail.com](mailto:subhampatr2006@gmail.com))
-* **Tarini Sankar Sau** ([tarinisankarsau750@gmail.com](mailto:tarinisankarsau750@gmail.com))
-* **Sandhya Manna** ([sandhyamanna19@gmail.com](mailto:sandhyamanna19@gmail.com))
+* **Jahid Khan**
 
 **Project:** WeatherGPT - AI-Powered Conversational Weather Intelligence for India
